@@ -3,8 +3,8 @@ font-size=14
 background-opacity = 0.9
 background-blur-radius = 30
 
-# Integrate the tab bar into the titlebar, mirroring wezterm's fancy tab bar
-macos-titlebar-style = tabs
+# Native tabs with a titlebar that blends into the terminal background (Ghostty default)
+macos-titlebar-style = transparent
 
 macos-option-as-alt = true
 
