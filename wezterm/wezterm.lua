@@ -4,6 +4,9 @@ local config = wezterm.config_builder()
 
 -- config.color_scheme = "rose-pine-moon"
 config.color_scheme = "Gruvbox Dark (Gogh)"
+-- Search the user font folder directly: macOS's font registry can lag behind
+-- (or miss) Homebrew-installed fonts, leaving WezTerm unable to find them
+config.font_dirs = { wezterm.home_dir .. "/Library/Fonts" }
 config.font = wezterm.font("Hack Nerd Font")
 config.font_size = 14.0
 -- config.window_background_opacity = 0.8
