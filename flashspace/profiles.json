@@ -1,0 +1,30 @@
+{
+  "profiles" : [
+    {
+      "id" : "0B83252B-824C-4B77-861F-7857B4DFFB0C",
+      "name" : "Default",
+      "workspaces" : [
+        {
+          "apps" : [
+
+          ],
+          "display" : "S27C900P",
+          "id" : "15CE1438-6B44-4A68-AB9D-CCF2CC476316",
+          "name" : "1",
+          "openAppsOnActivation" : false,
+          "shortcut" : "opt+1"
+        },
+        {
+          "apps" : [
+
+          ],
+          "display" : "S27C900P",
+          "id" : "6BB15A68-A3DA-4848-B6A4-D73B2CBFAC9E",
+          "name" : "2",
+          "openAppsOnActivation" : false,
+          "shortcut" : "opt+2"
+        }
+      ]
+    }
+  ]
+}
