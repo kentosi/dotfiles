@@ -6,7 +6,61 @@
       "workspaces" : [
         {
           "apps" : [
-
+            {
+              "bundleIdentifier" : "com.google.Chrome",
+              "iconPath" : "/Applications/Google Chrome.app/Contents/Resources/app.icns",
+              "name" : "Google Chrome"
+            },
+            {
+              "bundleIdentifier" : "com.anthropic.claudefordesktop",
+              "iconPath" : "/Applications/Claude.app/Contents/Resources/electron.icns",
+              "name" : "Claude"
+            },
+            {
+              "bundleIdentifier" : "com.apple.ActivityMonitor",
+              "iconPath" : "/System/Applications/Utilities/Activity Monitor.app/Contents/Resources/AppIcon.icns",
+              "name" : "Activity Monitor"
+            },
+            {
+              "bundleIdentifier" : "io.rancherdesktop.app",
+              "iconPath" : "/Applications/Rancher Desktop.app/Contents/Resources/icon.icns",
+              "name" : "Rancher Desktop"
+            },
+            {
+              "bundleIdentifier" : "com.sublimetext.4",
+              "iconPath" : "/Applications/Sublime Text.app/Contents/Resources/Sublime Text.icns",
+              "name" : "Sublime Text"
+            },
+            {
+              "bundleIdentifier" : "net.ankiweb.anki",
+              "iconPath" : "/Applications/Anki.app/Contents/Resources/anki.icns",
+              "name" : "Anki"
+            },
+            {
+              "bundleIdentifier" : "com.github.wez.wezterm",
+              "iconPath" : "/Applications/WezTerm.app/Contents/Resources/terminal.icns",
+              "name" : "WezTerm"
+            },
+            {
+              "bundleIdentifier" : "net.whatsapp.WhatsApp",
+              "iconPath" : "/Applications/WhatsApp.app/Contents/Resources/AppIcon.icns",
+              "name" : "‎WhatsApp"
+            },
+            {
+              "bundleIdentifier" : "com.jetbrains.intellij",
+              "iconPath" : "/Applications/IntelliJ IDEA.app/Contents/Resources/idea.icns",
+              "name" : "IntelliJ IDEA"
+            },
+            {
+              "bundleIdentifier" : "com.apple.AppStore",
+              "iconPath" : "/System/Applications/App Store.app/Contents/Resources/AppIcon.icns",
+              "name" : "App Store"
+            },
+            {
+              "bundleIdentifier" : "com.mitchellh.ghostty",
+              "iconPath" : "/Applications/Ghostty.app/Contents/Resources/Ghostty.icns",
+              "name" : "Ghostty"
+            }
           ],
           "display" : "S27C900P",
           "id" : "15CE1438-6B44-4A68-AB9D-CCF2CC476316",
