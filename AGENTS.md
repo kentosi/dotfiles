@@ -13,6 +13,7 @@ Folders with real depth to explain carry their own `AGENTS.md` — read that fil
 | Folder | Contents | Details |
 | --- | --- | --- |
 | `nvim/` | Neovim config (Lua, `lazy.nvim`) | [`nvim/AGENTS.md`](nvim/AGENTS.md) |
+| `nvim-linode/` | Lightweight Neovim config for the remote Linode server: same layout as `nvim/` but only options, keymaps (plus OSC 52 clipboard over SSH) and three plugins (vim-sneak, gruvbox-material, lualine). Not used on this Mac; on the server, symlink it to `~/.config/nvim` | follows [`nvim/AGENTS.md`](nvim/AGENTS.md) |
 | `wezterm/` | WezTerm terminal config (Lua) | [`wezterm/AGENTS.md`](wezterm/AGENTS.md) |
 | `herdr/` | `herdr` CLI/TUI config; `config.toml` and `.plugins.lock` symlinked live from `~/.config/herdr/` | [`herdr/AGENTS.md`](herdr/AGENTS.md) |
 | `herdr-app/` | Herdr desktop app config (separate from the CLI's); `settings.json` and `keys.json` symlinked live from `~/.config/herdr-app/` | [`herdr-app/AGENTS.md`](herdr-app/AGENTS.md) |
